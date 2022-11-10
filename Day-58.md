@@ -1,3 +1,5 @@
+Link: https://www.hackingwithswift.com/100/swiftui/58
+
 - Core Data entity relationship types with examples. One-to-many, many-to-many, one-to-one, many-to-one.
 - Setting up one-to-many relationship entity
 - Managing other entity features, such as removing duplicates using `NSMergePolicy` and unwrapping conditionals by making `NSManagedObject` subclass.
