@@ -1,0 +1,1 @@
+It's time for some consolidation on what I've learned so far, with key points and challenges.
