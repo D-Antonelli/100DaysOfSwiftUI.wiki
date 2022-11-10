@@ -1,3 +1,5 @@
+Link: https://www.hackingwithswift.com/100/swiftui/59
+
 - Takeaways from Core Data review:
 1. Core data is available on all of Apple's platforms
 2. We can generate code for Core Data entity on XCode, by simply adjusting the Codegen property in the data model inspector
