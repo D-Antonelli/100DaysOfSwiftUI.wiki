@@ -1,3 +1,25 @@
 Link: https://www.hackingwithswift.com/100/swiftui/60
 
-It's time for some consolidation on what I've learned so far, with key points and challenges.
+- Reasons why this code is invalid
+
+```
+struct ContentView: View {
+    var randomText: some View {
+        if Bool.random() {
+            return Text("Hello, World!")
+                .frame(width: 300)
+        } else {
+            return Text("Hello, World!")
+        }
+    }
+
+    var body: some View {
+        randomText
+    }
+}
+```
+
+- Some detailing about `@ViewBuilder`
+- Ways to implement conditional rendering to any kind of property that returns `View`
+- Type erasure - what is and trade-offs
+- 
