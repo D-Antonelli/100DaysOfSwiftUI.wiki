@@ -23,3 +23,4 @@ struct ContentView: View {
 - Ways to implement conditional rendering to any kind of property that returns `View`
 - Type erasure - what is and trade-offs
 - How to resolve decoding conflicts between custom data types and JSON and usage of `.keyDecodingStrategy`. 
+- Challenge project: https://github.com/D-Antonelli/FriendFace
