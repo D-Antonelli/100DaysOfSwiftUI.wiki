@@ -1,1 +1,3 @@
 - Working with Core Image: Integrating it with SwiftUI
+- Core Image is Apple's built-in framework for manipulating images, including blurring, sharpening, pixellation, vignetting.
+- It's not very straightforward to integrate Core Image into SwiftUI because it's written with UIKit.
