@@ -5,3 +5,8 @@
 - The definition of bitmap, the difference between bitmap vs vector
 - - Bitmap: is a collection of pixels, with each pixel storing the color code in bits.
 - - Vector: is a collection of shapes, or, components, with each shape storing the instruction about where to place them.
+- Image types:
+- - SwiftUI Image
+- - UIImage: Bitmaps, vectors, gifs
+- - CGImage: Bitmaps
+- - CIImage: Instructions about how to draw image. 
