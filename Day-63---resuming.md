@@ -10,3 +10,7 @@
 - - UIImage: Bitmaps, vectors, gifs
 - - CGImage: Bitmaps
 - - CIImage: Instructions about how to draw image. 
+- How UIKit works. The main components are as follows:
+- - UIView: The parent class of all views in the layouts, including labels, buttons, text fields..
+- - UIViewController: A class where views are formed.
+- - Delegation: A design pattern to indicate where change happens.
