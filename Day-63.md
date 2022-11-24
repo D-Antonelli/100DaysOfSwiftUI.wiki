@@ -1,3 +1,7 @@
 - Working with Core Image: Integrating it with SwiftUI
 - Core Image is Apple's built-in framework for manipulating images, including blurring, sharpening, pixellation, vignetting.
 - It's not very straightforward to integrate Core Image into SwiftUI because it's written with UIKit.
+- SwiftUI's `Image` is not fitting well to dynamically manipulating and saving image to phone library.
+- The definition of bitmap, the difference between bitmap vs vector
+- - Bitmap: is a collection of pixels, with each pixel storing the color code in bits.
+- - Vector: is a collection of shapes, or, components, with each shape storing the instruction about where to place them.
