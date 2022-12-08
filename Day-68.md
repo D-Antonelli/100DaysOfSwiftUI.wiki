@@ -1,1 +1,3 @@
-- Bucket List app
+- Using `Comparable` is favourable over sorting in place because:
+-- Is easy to maintain
+-- Helps separation of concerns
