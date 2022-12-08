@@ -27,4 +27,5 @@ How to write a file:
 - - URL to write to (get base url and create a file under it)
 - - Whether to make the write atomic, which means write "all at once" -> Other parts of the app would not be able to read data before it's completely written. If you choose otherwise, app would not crash but other parts might read part of data.
 
-
+- Extending `FileManager` to read from and write to user directory.
+- Learned how to use `completion` handler
