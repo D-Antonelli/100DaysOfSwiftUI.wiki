@@ -1,0 +1,4 @@
+- Improving MapKit integration
+- - Adding user location to a map
+- - Improving map annotations
+- - Editing map annotations
