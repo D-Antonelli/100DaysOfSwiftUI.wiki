@@ -1,1 +1,1 @@
-# Day 71
+- - It's good practice for data in complex projects complying to `Comparable` protocol rather than implementing custom inline sort functions in views. 
