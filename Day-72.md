@@ -1,0 +1,2 @@
+- - Introducing MVVM into SwiftUI project for separating business logic from view.
+- - Writing data securely to memory with `.completeFileProtection`, an option to make the file accessible only while the device is unlocked 
