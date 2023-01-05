@@ -1,2 +1,4 @@
 - - Introducing MVVM into SwiftUI project for separating business logic from view.
-- - Writing data securely to memory with `.completeFileProtection`, an option to make the file accessible only while the device is unlocked 
+- - Writing data securely to memory with `.completeFileProtection`, an option to make the file accessible only while the device is unlocked
+- - Understanding how @MainActor works and how to use it in an observed class to ensure that updates occur on the main thread.
+- - Authenticating user with FaceID 
