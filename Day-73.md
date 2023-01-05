@@ -1,1 +1,2 @@
-- - The Core Location framework is separate from the MapKit framework, but it enables us to perform tasks such as accessing the user's location.
+- The Core Location framework is separate from the MapKit framework, but it enables us to perform tasks such as accessing the user's location.
+- Local Authentication framework provides Touch ID and Face ID
