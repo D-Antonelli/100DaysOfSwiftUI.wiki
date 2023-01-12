@@ -1,1 +1,7 @@
-Will follow
+- How to make images accessible by giving them labels and defining their trait.
+- - If decorative, `Image(decorative: $name)`
+- - If image name is not defining what the image actually is, using `.accessibilityLabel()` modifier
+- - If image is serving more than one purpose, such as used as button, using `.accessibilityAddTraits(.isButton)` 
+- - Hiding accessible elements from Screen Reader
+- - Grouping elements with `accessibilityElement()`
+- - And reading actions such as increment / decrement with `.accessibilityAdjustableAction()`
