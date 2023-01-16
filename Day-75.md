@@ -1,1 +1,1 @@
-Will follow
+- Fixing accessibility problems from previous projects
