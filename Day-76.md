@@ -1,0 +1,4 @@
+- Accessibility labels should be short (ideally one or two words)
+- Image elements have `isImage` trait by default
+- Using `onTapGesture` requires that an accessibility trait should be defined, such as `isButton`
+- You can define more than one traits for a view
