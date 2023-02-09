@@ -6,3 +6,5 @@ stateDiagram
     Result --> .success(data)
     Result --> .failure(error)
 ```
+
+- Image interpolation: Controls how pixel blending is applied.
