@@ -7,4 +7,4 @@ stateDiagram
     Result --> .failure(error)
 ```
 
-- Image interpolation: Controls how pixel blending is applied.
+- Image interpolation: Controls how pixel blending is applied. Useful for QR codes, there's a bit performance issues as well.
