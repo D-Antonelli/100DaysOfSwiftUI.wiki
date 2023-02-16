@@ -3,4 +3,8 @@
 - - Be uniform - eg. if you're going to use context menus, use them in lots of places instead of one.
 - - Keep options short - max 3
 
-- Swipe actions:
+- Swipe actions
+- Notifications:
+- - `UserNotifications` library
+- - Two types: Local and Global
+
