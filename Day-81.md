@@ -6,5 +6,4 @@
 - Swipe actions
 - Notifications:
 - - `UserNotifications` library
-- - Two types: Local and Global
-
+- - Two types: Local(scheduled locally) and Remote (by server - push notifications)
