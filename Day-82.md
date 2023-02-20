@@ -1,0 +1,1 @@
+https://www.hackingwithswift.com/books/ios-swiftui/sharing-data-across-tabs-using-environmentobject
