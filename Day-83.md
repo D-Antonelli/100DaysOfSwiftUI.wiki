@@ -1,0 +1,1 @@
+- Using .textContentType() for form fields is useful for autocomplete data
