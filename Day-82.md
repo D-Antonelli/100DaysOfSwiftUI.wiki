@@ -1,1 +1,1 @@
-- ⭐️ Using struct vs class objects in sharing data: class allows to change instances directly & have it be updated in all other views at the same time.
+⭐️ Using struct vs class objects in sharing data: class allows to change instances directly & have it be updated in all other views at the same time.
