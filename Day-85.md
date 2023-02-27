@@ -1,4 +1,5 @@
 Wrapping up:
+
 ⭐️ Image interpolation
 
 ⭐️ Result
