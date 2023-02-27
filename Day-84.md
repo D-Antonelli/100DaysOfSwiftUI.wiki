@@ -1,3 +1,4 @@
 - Encapsulation
 - Creating context menu
 - Caching data while updating the view
+- Setting up UserNotifications, scheduling a trial notification
