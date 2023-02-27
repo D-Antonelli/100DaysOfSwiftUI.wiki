@@ -1,1 +1,3 @@
 - Encapsulation
+- Creating context menu
+- Caching data while updating the view
