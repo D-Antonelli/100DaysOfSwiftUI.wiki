@@ -1,1 +1,1 @@
-⏰ Setting up a `Timer`
+⏰ Setting up a `Timer` for repeating tasks.
