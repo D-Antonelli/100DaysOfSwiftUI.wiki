@@ -8,4 +8,6 @@
 
 ⭐️ You can implement `CoreHaptics` framework for more complex haptics.
 
-Next: Experiment with complex haptics with `CoreHaptics`
+🔬 Experiment with complex haptics with `CoreHaptics`
+
+🎯 Controlling user interactivity in SwiftUI with `allowsHitTesting` and `contentShape`. 
