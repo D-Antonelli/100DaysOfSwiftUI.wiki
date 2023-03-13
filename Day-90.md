@@ -1,0 +1,2 @@
+- Using `UIFeedbackGenerator`'s `UINotificationFeedbackGenerator` class for giving haptic feedback.
+- Getting the Taptic Engine ready with `prepare` so as to prevent feedback delays.
