@@ -1,1 +1,1 @@
-Next -> https://www.hackingwithswift.com/books/ios-swiftui/counting-down-with-a-timer
+- Adding new functionalities to finish `Flashzilla` game, such as setting up countdown with `Timer`, holding Timer when app is in the background, and disabling user interaction with `.allowsHitTesting(Bool)` once time is up 
