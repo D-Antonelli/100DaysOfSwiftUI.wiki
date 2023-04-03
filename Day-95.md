@@ -2,6 +2,7 @@
 
 - **Functional vs imperative programming:** While former commands `how` things should happen, latter `what` we want to happen.
 - Arrays, Result and Optional few examples where you can apply functional programming with map.
+- Transform data with Swift: Map, CompactMap etc..
 - **Higher order functions:** Functions that accept a function as a parameter, and returns a function as return value, such as `map()` and `filter()`
 - Functional programming with `Result` allows us to use `map` and `mapError`, such as:
 
